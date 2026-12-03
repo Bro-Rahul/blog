@@ -20,6 +20,15 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Simulated API
+
+The app includes in-memory API routes for testing:
+
+- `GET /api/users` lists the sample users; `POST /api/users` creates one.
+- `GET /api/posts` lists the sample posts; `POST /api/posts` creates one for an existing user.
+
+Send JSON when creating a user (`name`, `username`, `email`) or post (`userId`, `title`, `body`). Created data is held in memory and resets when the server restarts.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

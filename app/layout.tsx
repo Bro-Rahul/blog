@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Geist } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
+import { GoogleTagManager } from "@next/third-parties/google";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,10 +20,14 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID!;
+
   return (
     <html lang="en" className={`${geistSans.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <SiteHeader />
+        <GoogleTagManager gtmId={GTM_ID} />
+
         {children}
         <footer className="site-footer" id="about">
           <div className="page-shell footer-inner">

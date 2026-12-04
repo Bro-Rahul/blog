@@ -35,7 +35,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               margin<span>.</span>
             </Link>
             <p>A little room for the ideas that stay with us.</p>
-            <span className="footer-note">Made for curious minds</span>
+            <nav className="footer-links" aria-label="Footer navigation">
+              <Link href="/#stories">Stories</Link>
+              <Link href="/write">Write a story</Link>
+              <Link href="/#about">About</Link>
+            </nav>
           </div>
         </footer>
       </body>

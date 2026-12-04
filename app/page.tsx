@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { BlogFeed } from "@/components/blog-feed";
 import { getBlogPosts } from "@/lib/posts";
 
@@ -21,9 +22,13 @@ export default async function Home() {
             Notes on the things we make, the lives we lead, and everything that
             happens between the lines.
           </p>
-          <a className="text-link" href="#stories">
+          <Link className="text-link" href="#stories">
             Find your next read <span aria-hidden="true">↓</span>
-          </a>
+          </Link>
+          <span className="intro-link-divider" aria-hidden="true">·</span>
+          <Link className="text-link" href="/write">
+            Write your own <span aria-hidden="true">↗</span>
+          </Link>
         </div>
         <div className="intro-art" aria-hidden="true">
           <div className="art-sun" />

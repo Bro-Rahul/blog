@@ -74,7 +74,7 @@ button {
   color: #b07649;
 }
 
-.main-nav {
+.menu-links {
   display: flex;
   gap: 38px;
   margin-left: 46px;
@@ -82,7 +82,7 @@ button {
   font-size: 13px;
 }
 
-.main-nav a,
+.menu-links a,
 .header-cta,
 .text-link,
 .story-card h3 a,
@@ -91,7 +91,7 @@ button {
   transition: color 180ms ease;
 }
 
-.main-nav a:hover,
+.menu-links a:hover,
 .text-link:hover,
 .story-card h3 a:hover,
 .featured-copy h3 a:hover {
@@ -170,6 +170,12 @@ button {
   color: var(--muted);
   font-size: 14px;
   line-height: 1.8;
+}
+
+.intro-link-divider {
+  display: inline-block;
+  margin-inline: 14px;
+  color: #aaa99f;
 }
 
 .text-link {
@@ -665,6 +671,21 @@ button {
   gap: 20px;
 }
 
+.footer-links {
+  display: flex;
+  gap: 22px;
+  color: #bdc5b9;
+  font-size: 10px;
+}
+
+.footer-links a {
+  transition: color 180ms ease;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
 .site-footer .wordmark {
   font-size: 22px;
 }
@@ -678,6 +699,149 @@ button {
   margin: 0;
   color: #bdc5b9;
   font-size: 10px;
+}
+
+.write-page {
+  min-height: 720px;
+  padding-top: 33px;
+  padding-bottom: 92px;
+}
+
+.write-heading {
+  max-width: 760px;
+  margin: 56px 0 38px;
+}
+
+.write-heading h1 {
+  margin: 18px 0 12px;
+  font-family: var(--font-geist-sans), Georgia, serif;
+  font-size: clamp(46px, 7vw, 72px);
+  font-weight: 450;
+  letter-spacing: -4px;
+  line-height: 1;
+}
+
+.write-heading h1 em {
+  color: var(--green);
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.write-heading > p:last-child {
+  max-width: 520px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.write-form {
+  max-width: 760px;
+  padding: 34px;
+  border: 1px solid var(--line);
+  background: #f1f0e9;
+}
+
+.write-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #62695f;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.write-form label + label {
+  margin-top: 22px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.form-row label + label {
+  margin-top: 0;
+}
+
+.write-form input,
+.write-form select,
+.write-form textarea {
+  width: 100%;
+  border: 1px solid #ced0c4;
+  border-radius: 0;
+  background: #faf9f4;
+  color: var(--ink);
+  outline: none;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.write-form input,
+.write-form select {
+  height: 48px;
+  padding: 0 14px;
+}
+
+.write-form textarea {
+  min-height: 220px;
+  resize: vertical;
+  padding: 14px;
+  line-height: 1.7;
+}
+
+.write-form input:focus,
+.write-form select:focus,
+.write-form textarea:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(53, 90, 71, 0.09);
+}
+
+.publish-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 24px;
+  padding: 13px 18px;
+  border: 1px solid var(--green);
+  background: var(--green);
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.publish-button:hover {
+  background: #294736;
+}
+
+.publish-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.form-status {
+  margin: 20px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid;
+  font-size: 12px;
+}
+
+.form-status-success {
+  border-color: #4f765c;
+  background: #dde7d9;
+  color: #355a47;
+}
+
+.form-status-error {
+  border-color: #a76349;
+  background: #eee0d8;
+  color: #7c4937;
 }
 
 .post-page {
@@ -1000,9 +1164,11 @@ button {
 
   .site-header {
     height: 70px;
+    gap: 12px;
   }
 
-  .main-nav {
+  .menu-links {
+    justify-content: center;
     gap: 18px;
     margin-left: 0;
     font-size: 11px;
@@ -1107,6 +1273,32 @@ button {
   .footer-inner {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+  }
+
+  .write-page {
+    min-height: 0;
+    padding-bottom: 62px;
+  }
+
+  .write-heading {
+    margin: 42px 0 28px;
+  }
+
+  .write-heading h1 {
+    font-size: clamp(44px, 12vw, 58px);
+    letter-spacing: -3px;
+  }
+
+  .write-form {
+    padding: 22px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
     gap: 10px;
   }
 
@@ -1154,7 +1346,7 @@ button {
     font-size: 22px;
   }
 
-  .main-nav {
+  .menu-links {
     gap: 12px;
     font-size: 10px;
   }
